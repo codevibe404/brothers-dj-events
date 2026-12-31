@@ -18,7 +18,7 @@ Deno.serve(async (req) => {
     const { data: b, error } = await supabase.from("bookings").select("*").eq("id", booking_id).single();
     if (error || !b) return Response.json({ error: "Booking not found" }, { status: 404 });
     const message = [
-      "New DJ booking request — BROTHERS DJ AND EVENT'S",
+      "New DJ booking request — BROTHERS EVENT",
       `Name: ${b.customer_name}`,
       `Phone: ${b.phone}`,
       `Event: ${b.event_type}`,
