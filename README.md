@@ -1,4 +1,4 @@
-# BROTHERS DJ AND EVENT'S — Website
+# BROTHERS EVENT — Website
 
 A responsive DJ/event booking website with a public catalogue, Supabase database, protected admin login, bookings dashboard, editable setups/categories/gallery and WhatsApp handoff.
 

@@ -4,3 +4,14 @@
 
 .brand-logo{width:54px;height:54px;object-fit:contain;border-radius:50%;background:#f5f0e5;border:1px solid #b99a46;box-shadow:0 0 18px #b99a4630;flex:0 0 auto}
 .announcement{background:#1b180f;color:#e0cf9b}.pulse,.eyebrow span{background:#c6a653;box-shadow:0 0 12px #c6a653}.hero h1 em,.section h2 span,.event-band h2 span,.booking-section h2 span{color:#d2b45e;text-shadow:0 0 35px #b99a4644}.event-band{background:radial-gradient(ellipse at 80% 20%,#4a3b19 0%,#211c10 35%,#0b0a08 75%)}.booking-glow{background:#b99a4622}
+
+/* Multi-select booking choices */
+.choice-field{margin-bottom:17px}
+.choice-heading{display:block;font-size:9px;color:#aaa4b3;letter-spacing:1.1px;font-weight:800;margin-bottom:10px}
+.choice-heading small{display:block;margin-top:6px;color:#8e8997;font-size:9px;letter-spacing:.2px;font-weight:500;text-transform:none}
+.choice-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.choice-option{display:flex!important;align-items:center;gap:10px;margin:0!important;padding:12px;background:#1a1811;border:1px solid #ffffff19;color:#ddd8e2!important;font-size:11px!important;letter-spacing:0!important;font-weight:600!important;cursor:pointer;transition:border-color .2s,background .2s}
+.choice-option:has(input:checked){border-color:#b99a46;background:#292315;color:#f4df9e!important}
+.choice-option input{width:16px;height:16px;flex:0 0 16px;margin:0;accent-color:#b99a46}
+.choice-hint{font-size:10px;color:#888292;line-height:1.5;margin:9px 0 0}
+@media(max-width:520px){.choice-list{grid-template-columns:1fr}}

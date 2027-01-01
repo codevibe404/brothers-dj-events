@@ -41,7 +41,7 @@ create table if not exists public.bookings (
 );
 create table if not exists public.site_settings (
   id integer primary key default 1 check (id = 1),
-  business_name text not null default 'BROTHERS DJ AND EVENT''S',
+  business_name text not null default 'BROTHERS EVENT',
   contact_phone text default '',
   whatsapp_number text default '',
   instagram_url text default '',

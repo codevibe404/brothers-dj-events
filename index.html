@@ -15,7 +15,7 @@
 <body>
   <div class="announcement"><span class="pulse"></span> BOOKINGS OPEN FOR THE UPCOMING EVENT SEASON</div>
   <header class="site-header">
-    <a class="brand" href="#home"><img class="brand-logo" src="assets/brothers-event-logo.png" alt="Brother’s Event logo"><span class="brand-name">BROTHERS <b>DJ & EVENTS</b></span></a>
+    <a class="brand" href="#home"><img class="brand-logo" src="assets/brothers-event-logo.png" alt="Brother’s Event logo"><span class="brand-name">BROTHERS EVENT</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
     <nav id="mainNav">
       <a href="#setups">DJ SETUPS</a><a href="#events">EVENTS</a><a href="#gallery">GALLERY</a><a href="#about">ABOUT</a>
@@ -56,9 +56,9 @@
       <form class="booking-form" id="bookingForm">
         <div class="form-title">REQUEST A BOOKING <span>●</span></div>
         <div class="form-row"><label>YOUR NAME<input name="customer_name" required placeholder="Enter your full name"></label><label>MOBILE NUMBER<input name="phone" required inputmode="tel" placeholder="+91 XXXXX XXXXX"></label></div>
-        <div class="form-row"><label>EVENT TYPE<select name="event_type" id="eventType" required><option value="">Select your event</option></select></label><label>EVENT DATE<input name="event_date" type="date" required></label></div>
+        <div class="form-row"><div class="choice-field"><span class="choice-heading">EVENT TYPE <small>Select all that apply</small></span><div id="eventChoices" class="choice-list"></div></div><label>EVENT DATE<input name="event_date" type="date" required></label></div>
         <label>EVENT LOCATION<input name="location" required placeholder="Venue / city / area"></label>
-        <label>PREFERRED DJ SETUP<select name="setup_id" id="setupSelect"><option value="">Not sure yet — suggest a setup</option></select></label>
+        <div class="choice-field"><span class="choice-heading">PREFERRED DJ SETUPS & SERVICES <small>You can select more than one</small></span><div id="setupChoices" class="choice-list setup-choices"></div><p class="choice-hint">Choose any combination — for example, Wedding DJ Setup + Lighting + Photo Booth.</p></div>
         <label>ANY SPECIAL REQUIREMENTS<textarea name="message" rows="3" placeholder="Tell us about your event, guest count, lighting, sound or anything else…"></textarea></label>
         <button class="btn btn-primary submit-btn" type="submit">SEND BOOKING REQUEST <span>↗</span></button>
         <p class="form-small">Submitting a request does not confirm a booking. Our team will contact you to confirm availability and pricing.</p>
@@ -66,6 +66,6 @@
       </form>
     </div></section>
   </main>
-  <footer><a class="brand" href="#home"><img class="brand-logo" src="assets/brothers-event-logo.png" alt="Brother’s Event logo"><span class="brand-name">BROTHERS <b>DJ & EVENTS</b></span></a><p>MAKE EVERY CELEBRATION UNFORGETTABLE.</p><div class="footer-links"><a href="#setups">Setups</a><a href="#booking">Bookings</a><a id="footerInstagram" href="https://www.instagram.com/prem.keer_official/" target="_blank" rel="noopener">Instagram ↗</a><a href="admin.html">Admin</a></div><small>© <span id="year"></span> BROTHERS EVENT. ALL RIGHTS RESERVED.</small></footer>
+  <footer><a class="brand" href="#home"><img class="brand-logo" src="assets/brothers-event-logo.png" alt="Brother’s Event logo"><span class="brand-name">BROTHERS EVENT</span></a><p>MAKE EVERY CELEBRATION UNFORGETTABLE.</p><div class="footer-links"><a href="#setups">Setups</a><a href="#booking">Bookings</a><a id="footerInstagram" href="https://www.instagram.com/prem.keer_official/" target="_blank" rel="noopener">Instagram ↗</a><a href="admin.html">Admin</a></div><small>© <span id="year"></span> BROTHERS EVENT. ALL RIGHTS RESERVED.</small></footer>
   <script src="js/config.js"></script><script src="js/app.js"></script>
 </body></html>
